@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Kitesa Merga</title>
+    <meta name="description" content="Featured projects by Kitesa Merga — full-stack web applications built with React, Node.js, Express, and MongoDB.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" style="text-decoration:none;">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h1>KiTE<span>sa</span></h1>
+                </div>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="index.html#about" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span>About</span>
+                </a></li>
+                <li><a href="index.html#services" class="nav-link">
+                    <i class="fas fa-cogs"></i>
+                    <span>Services</span>
+                </a></li>
+                <li><a href="portfolio.html" class="nav-link active">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Portfolio</span>
+                </a></li>
+                <li><a href="index.html#testimonials" class="nav-link">
+                    <i class="fas fa-comments"></i>
+                    <span>Reviews</span>
+                </a></li>
+                <li><a href="index.html#contact" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="login.html" class="btn-login">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <span>Login</span>
+                </a>
+                <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="portfolio-page-header">
+        <div class="container">
+            <a href="index.html" class="back-home-link">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <p class="section-subtitle">A closer look at what I've built — from architecture to deployment</p>
+        </div>
+    </header>
+
+    <!-- Project: Bus Station Scheduling System -->
+    <section id="bus-station" class="project-detail">
+        <div class="container">
+            <div class="project-layout">
+                <div class="project-visual">
+                    <div class="project-icon-panel" style="background: linear-gradient(135deg, var(--primary), var(--secondary));">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <p class="project-eyebrow">Full-Stack Web Application</p>
+                    <h3 class="project-title">Bus Station Scheduling System</h3>
+                    <p class="project-description">
+                        A complete bus booking and scheduling platform with role-based access for passengers,
+                        drivers, and admins. Built a multi-step payment flow with local payment options
+                        (TeleBirr, CBE Birr, Awash Bank, Amole, COOPay), automated email confirmations, and
+                        booking logic that prevents duplicates and filters cancelled tickets. Along the way I
+                        solved real production issues — a Mongoose hook conflict, a Linux filename
+                        case-sensitivity bug, an Express version incompatibility, and SPA routing on Vercel.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Nodemailer</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://bus-station-frontend-three.vercel.app" class="btn-primary" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt"></i> Visit Live Site
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project: Stride -->
+    <section id="stride" class="project-detail">
+        <div class="container">
+            <div class="project-layout reverse">
+                <div class="project-visual">
+                    <div class="project-icon-panel" style="background: linear-gradient(135deg, #2196F3, #0D47A1);">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <p class="project-eyebrow">Frontend / E-Commerce</p>
+                    <h3 class="project-title">Stride — Shoe E-Commerce</h3>
+                    <p class="project-description">
+                        A modern shoe e-commerce site featuring an interactive 3D hero section and smooth
+                        scroll-based transitions for an immersive browsing experience. Designed with a strong
+                        focus on visual polish and user engagement, going beyond typical e-commerce templates,
+                        with direct customer contact built in via Telegram integration.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">Three.js</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://shoesite-beta.vercel.app" class="btn-primary" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt"></i> Visit Live Site
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project: Faarfannoo -->
+    <section id="faarfannoo" class="project-detail">
+        <div class="container">
+            <div class="project-layout">
+                <div class="project-visual">
+                    <div class="project-icon-panel" style="background: linear-gradient(135deg, #4CAF50, #2E7D32);">
+                        <i class="fas fa-music"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <p class="project-eyebrow">Full-Stack Web Application</p>
+                    <h3 class="project-title">Faarfannoo — Music Scale & Style Explorer</h3>
+                    <p class="project-description">
+                        A full-stack application for exploring musical scales and styles, covering both
+                        Ethiopian and Western music traditions. Offers an organized, searchable interface for
+                        musicians and learners to browse scale and style data, backed by a structured database
+                        built to handle a niche cultural use case cleanly.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://scale-and-styles-dv7h.vercel.app/" class="btn-primary" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt"></i> Visit Live Site
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project: Student Management System -->
+    <section id="student-mgmt" class="project-detail">
+        <div class="container">
+            <div class="project-layout reverse">
+                <div class="project-visual">
+                    <div class="project-icon-panel" style="background: linear-gradient(135deg, #ff6b6b, #ffa726);">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <p class="project-eyebrow">Full-Stack Web Application</p>
+                    <h3 class="project-title">Student Management System</h3>
+                    <p class="project-description">
+                        A student records platform with role-based access for admins, monitors, and students.
+                        Supports full CRUD functionality tailored to each role's permissions, streamlining
+                        record-keeping and cutting down on manual admin work with a clean, functional interface.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://student-management-system-client-red.vercel.app/" class="btn-primary" target="_blank" rel="noopener">
+                            <i class="fas fa-external-link-alt"></i> Visit Live Site
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-background">
+            <div class="pattern-overlay"></div>
+        </div>
+        <div class="cta-content">
+            <h2>Have a Project in Mind?</h2>
+            <p>Let's build something great together.</p>
+            <div class="cta-buttons">
+                <a href="index.html#contact" class="btn-primary btn-large">
+                    <i class="fas fa-paper-plane"></i>
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kitesa Merga. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> by Kitesa</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
