@@ -60,7 +60,6 @@ document.addEventListener('DOMContentLoaded', function () {
         skillBars.forEach(bar => {
             const targetWidth = getComputedStyle(bar).getPropertyValue('--target-width') ||
                 bar.dataset.width;
-            // Fallback: use inline style width set via CSS class widths already defined
             bar.classList.add('animate');
         });
     }
@@ -152,8 +151,6 @@ document.addEventListener('DOMContentLoaded', function () {
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
             submitBtn.disabled = true;
 
-            // NOTE: this only simulates sending. Connect a real backend
-            // (e.g. Formspree, EmailJS, or your own API) to actually deliver messages.
             setTimeout(() => {
                 submitBtn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
                 submitBtn.style.background = 'linear-gradient(135deg, #4CAF50, #2E7D32)';
@@ -212,6 +209,22 @@ document.addEventListener('DOMContentLoaded', function () {
         progressBar.style.width = scrolled + '%';
     }, { passive: true });
 
-    // Expose toggleTheme globally (used by inline onclick in HTML)
+    // Expose toggleTheme globally
     window.toggleTheme = toggleTheme;
+
+    /* ---------- Enhanced Editorial Typing Effect for Hero Subtitle ---------- */
+    const heroDesc = document.querySelector('.hero-description');
+    if (heroDesc) {
+        const originalText = heroDesc.textContent;
+        heroDesc.textContent = '';
+        let i = 0;
+        const typeWriter = () => {
+            if (i < originalText.length) {
+                heroDesc.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 35);
+            }
+        };
+        setTimeout(typeWriter, 500);
+    }
 });
